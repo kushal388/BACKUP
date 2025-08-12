@@ -1,0 +1,128 @@
+•  How do you protect secret keys in Node.js apps?
+•  Why should you use dotenv for environment variables?
+•  What is helmet used for in Node.js?
+•  How do you avoid using eval() in Node.js?
+•  How do you prevent directory traversal attacks?
+•  How can you validate incoming request data?
+•  What is a secure way to handle passwords?
+•  How do you create secure JWT tokens in Node.js?
+•  Why should you avoid logging sensitive data?
+•  What is rate limiting and why is it important?
+•  How can you secure HTTP headers in Node.js?
+•  What is a safe way to store sessions?
+•  How can you prevent brute force login attempts?
+•  What are best practices for error handling in Node.js?
+•  How do you protect against DoS attacks?
+•  What is a safe way to serve static files?
+•  How can you sanitize user input in Node.js?
+ 
+Performance Optimization
+ 
+1. How do you prevent blocking the event loop?
+2. Why should you use async code in Node.js?
+3. How can clustering improve Node.js performance?
+4. What is middleware and how does it affect performance?
+5. How do you cache data in Node.js?
+6. What is a good way to serve static files efficiently?
+7. Why is using streams better for large files?
+8. How do you monitor memory usage?
+9. How can you speed up API responses?
+10. Why should you limit request body sizes?
+11. How can you reuse database connections efficiently?
+12. How do you reduce logging overhead?
+13. How can you reduce response time for API routes?
+14. What is the benefit of paginating data?
+15. How do you keep your Node.js app lightweight?
+ 
+ 
+JAVASCRIPT SECURITY
+ 
+1. What is XSS and how do you prevent it in JavaScript?
+2. Why should you avoid using innerHTML?
+3. How do you sanitize user input in JavaScript?
+4. What is the risk of storing tokens in localStorage?
+5. How do you safely compare passwords?
+6. What is the danger of using eval()?
+7. What is a content security policy (CSP)?
+8. How can you protect data from being exposed in the browser console?
+9. What are secure ways to handle authentication tokens?
+10. Why should you not trust client-side validation alone?
+11. What is clickjacking and how do you prevent it?
+12. What are safe ways to handle dynamic DOM updates?
+13. How do you handle secure redirects in JavaScript?
+14. Why should you validate data both on frontend and backend?
+15. How do you detect unsafe script tags?
+16. What is DOM-based XSS?
+17. Why avoid global variables in JS?
+18. What is CORS and how does it relate to JS security?
+19. How do you secure cookies from JavaScript?
+20. Why avoid hardcoding secrets in JS files?
+ 
+ 
+JAVA SCRIPT PERFORMANCE OPTIMIZATION
+ 
+•  What is debouncing and when should you use it?
+•  What is throttling and how is it different from debouncing?
+•  How do you reduce memory usage in a JS app?
+•  What is the impact of large DOM trees on performance?
+•  How do you minimize reflows and repaints?
+•  What is event delegation and why is it useful?
+•  How can you optimize loops in JavaScript?
+•  What tools can help debug performance issues?
+•  Why should you avoid frequent DOM access?
+•  How do you reduce bundle size?
+•  What is lazy loading in JavaScript?
+•  How do you reduce the number of API calls?
+•  How do you profile JavaScript functions?
+•  How do closures affect memory use?
+•  What is a memory leak in JavaScript?
+•  How do you improve performance in large forms?
+•  What is the use of setTimeout for performance?
+•  When should you use web workers?
+•  How does localStorage affect performance?
+ 
+EXPRESS JS SECRURITY
+ 
+•  What is the use of Helmet in Express?
+•  How do you set up CORS securely?
+•  How do you sanitize request data in Express?
+•  What is rate limiting and how is it implemented in Express?
+•  How do you handle secure cookie settings?
+•  How do you prevent file upload vulnerabilities?
+•  What is the risk of using req.body without validation?
+•  What are safe ways to serve static files?
+•  How do you secure API endpoints in Express?
+•  What is the best way to handle authentication?
+•  How do you log user actions safely?
+•  Why validate query and path params?
+•  What is HTTP Parameter Pollution?
+•  What’s the secure way to return errors?
+•  What is the role of JWTs in securing routes?
+•  How do you secure headers in Express?
+•  How do you limit request size?
+ 
+EXPRESS JS PERFORMANCE
+ 
+1. How do you cache routes in Express?
+2. What is middleware chaining and how does it affect speed?
+3. How do you optimize JSON parsing in Express?
+4. How can you serve static files faster?
+5. What’s the benefit of using compression?
+6. How do you reduce API response time?
+7. How do you prevent blocking middleware?
+8. Why use async handlers?
+9. How do you profile Express routes?
+10. How do you reduce cold starts in Express apps?
+11. What is the impact of logging on performance?
+12. How do you monitor Express app health?
+13. Why paginate API results?
+14. How do you use a reverse proxy for performance?
+15. When should you use caching headers?
+16. What is the benefit of keeping middleware minimal?
+17. What’s the fastest way to check authentication in routes?
+ 
+ 
+ 
+ 
+ 
+

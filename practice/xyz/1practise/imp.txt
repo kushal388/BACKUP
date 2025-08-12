@@ -1,0 +1,7 @@
+| Method             | Used For                                 | Syntax                                       | Where to Use          | Accepts Middleware? | Accepts Router? |
+| ------------------ | ---------------------------------------- | -------------------------------------------- | --------------------- | ------------------- | --------------- |
+| **`app.get()`**    | Define top-level GET route               | `app.get(path, [middleware...], handler)`    | `app.js` / `index.js` | ✅ Yes               | ❌ No            |
+| **`app.use()`**    | Apply middleware or mount router         | `app.use(path, middleware OR router)`        | `app.js` / `index.js` | ✅ Yes               | ✅ Yes           |
+| **`router.get()`** | Define GET route in sub-router           | `router.get(path, [middleware...], handler)` | `routes/*.js`         | ✅ Yes               | ❌ No            |
+| **`router.use()`** | Apply middleware to router or sub-router | `router.use([path], middleware OR router)`   | `routes/*.js`         | ✅ Yes               | ✅ Yes           |
+ 

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Debounce</h3>
+    <input type="text" placeholder="start search" id="search">
+
+    <script>
+
+            function debounce(callback , delay){
+                let timer;
+
+                return function(e){
+                    clearTimeout(timer)
+
+                    timer = setTimeout(()=> {
+                        callback(e)
+                    } ,delay)
+                }
+
+
+            }
+
+
+            function logSearch(e){
+                console.log("start searching for ", e.target.value);
+                
+            }
+
+
+            let debouncesearch = debounce(logSearch , 500)
+
+            document.getElementById("search").addEventListener("input", debouncesearch)
+
+
+
+    </script>
+</body>
+</html>

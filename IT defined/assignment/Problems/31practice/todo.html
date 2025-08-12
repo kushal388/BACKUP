@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Todolist</h2>
+
+    <input type="text" placeholder="Enter a  task" id="task">
+
+    <button id="submit" onclick="addTask()">ADD</button>
+
+    <ul id="result_list">
+
+    </ul>
+
+        <script>
+        
+            function addTask(){
+                let todoItem = document.getElementById('task').value
+
+
+                if(todoItem.trim() === ""){
+                    alert("enter a task")
+                    return;
+                }
+
+                let li = document.createElement('li')
+                li.textContent = todoItem
+
+                let editBTn = document.createElement("button")
+                editBTn.textContent = "EDIT"
+
+                editBTn.onclick = function(){
+                    let newtask = prompt("enter a  new task", li.firstChild.textContent)
+                    li.firstChild.textContent = newtask
+                }
+
+                let removeBtn = document.createElement("button")
+                removeBtn.textContent = "Remove"
+
+                removeBtn.onclick = function(){
+                    li.remove()
+                }
+                   
+                
+
+                li.appendChild(editBTn)
+                li.appendChild(removeBtn)
+
+                document.getElementById("result_list").appendChild(li)
+
+                document.getElementById("task").value=""
+    
+
+
+            }
+        </script>
+
+</body>
+</html>

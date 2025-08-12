@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Document</title>
+
+  <style>
+    button {
+      all: unset;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 10px;
+    }
+
+    .center-div {
+      width: 300px;
+      margin: 0 auto;
+    }
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 0;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .task-text {
+      flex: 1;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    li button {
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+
+    .center-div {
+        width: 300px;
+        margin: 0 auto;
+        text-align: center; /* 🔸 This centers the text content */
+        }
+  </style>
+</head>
+<body>
+  <div class="center-div">
+    <h3>TO DO LIST</h3>
+
+    <input type="text" id="todo" placeholder="Enter your task" />
+    <button onclick="addTodo()">ADD</button>
+
+    <ul id="todo_list_item"></ul>
+  </div>
+
+  <script>
+    function addTodo() {
+      let todoItem = document.getElementById("todo").value.trim();
+
+      if (!todoItem) {
+        alert("Please enter a task.");
+        return;
+      }
+
+      const li = document.createElement("li");
+
+      const textNode = document.createTextNode(todoItem);
+      const taskText = document.createElement("div");
+      taskText.className = "task-text";
+      taskText.appendChild(textNode);
+
+      const editBtn = document.createElement("button");
+      editBtn.textContent = "✏️";
+      editBtn.onclick = function () {
+        const newTask = prompt("Edit the task:", taskText.textContent);
+        if (newTask !== null && newTask.trim() !== "") {
+          taskText.textContent = newTask;
+        }
+      };
+
+      const removeBtn = document.createElement("button");
+      removeBtn.textContent = "❌";
+      removeBtn.onclick = function () {
+        li.remove();
+      };
+
+      const btnGroup = document.createElement("div");
+      btnGroup.className = "btn-group";
+      btnGroup.appendChild(editBtn);
+      btnGroup.appendChild(removeBtn);
+
+      li.appendChild(taskText);
+      li.appendChild(btnGroup);
+
+      document.getElementById("todo_list_item").appendChild(li);
+      document.getElementById("todo").value = "";
+    }
+  </script>
+</body>
+</html>

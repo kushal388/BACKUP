@@ -1,0 +1,42 @@
+!DOCTYPE html
+html lang=en
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    titleDocumenttitle
+head
+body
+    
+    button onclick=getdata()GET DATAbutton
+
+    div id = resultdiv
+
+    script
+
+        function getdata(){
+        let xhr = new  XMLHttpRequest();
+        xhr.open(GET, httpsfakestoreapi.comproducts1, true)
+        xhr.onload = function(){
+            if(xhr.status=== 200){
+                let product = JSON.parse(xhr.responseText)
+                displaydata(product)
+            }
+        }
+        xhr.send()
+    }
+
+        function displaydata(product){
+            const container = document.getElementById(result)
+            container.innerHTML = `
+                    h2title  ${product.title}h2
+                     h2price  ${product.price}h2
+                      h2description  ${product.description}h2
+                    
+            `
+        }
+
+
+
+    script
+body
+html

@@ -1,0 +1,57 @@
+Q: Write a simple Express.js server that listens on port 3000 and returns "Hello World" on the / route.
+
+Q: Create an Express route /user/:id that sends back the id in the response.
+
+Q: Write a route /time that returns the current server time in JSON format.
+
+2. Middleware
+Q: Write custom middleware that logs the request method and URL for every incoming request.
+
+Q: Write middleware that blocks access to all routes if a query parameter token is missing.
+
+Q: Create an error-handling middleware that catches all errors and returns a 500 status with a JSON error message.
+
+3. Route Handling
+Q: Create a /data GET route that responds with data from an in-memory JavaScript array.
+
+Q: Write a POST route /add-user that accepts JSON data and stores it in an array.
+
+Q: Write a DELETE route /delete-user/:id that removes a user from the array.
+
+4. URL Params, Query & Body
+Q: Write a route /search that reads a q query parameter and returns it in JSON.
+
+Q: Create a /sum POST route that accepts two numbers in JSON body and returns their sum.
+
+Q: Write a route /greet/:name that returns "Hello, <name>!" using route parameters.
+
+5. Performance
+Q: Implement caching for a /products GET route using an in-memory object for 10 seconds.
+
+Q: Optimize a file download route to use streaming instead of loading the file into memory.
+
+Q: Add middleware that compresses responses using compression package.
+
+6. Security
+Q: Create a route /secure that requires a valid API key in the request header.
+
+Q: Implement rate limiting on all POST requests using express-rate-limit.
+
+Q: Create CSRF protection for a POST route using the csurf package.
+
+7. Error Handling & Validation
+Q: Write a /register POST route that validates email and password using express-validator.
+
+Q: Create a global error handler that logs errors to a file using fs.
+
+8. Advanced Concepts
+Q: Create a router /api/users with separate GET and POST methods using express.Router().
+
+Q: Write middleware that only applies to routes starting with /admin.
+
+Q: Create a /upload route that accepts a file upload using multer.
+
+Q: Implement pagination for /items GET route with page and limit query parameters.
+
+Q: Write a WebSocket-like real-time route using Express with Server-Sent Events (SSE).
+

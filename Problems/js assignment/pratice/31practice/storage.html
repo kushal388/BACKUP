@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"  id ="name" placeholder="enter a name"><br><br>
+    <input type="text" id ="id" placeholder="enter a id">
+    <br><br>
+    <button onclick="getDetils()">store to local storage</button>
+    <br><br>
+   <button onclick="removeDetails()">remove local storage</button>
+    <br><br>
+   <button onclick="removeNameDetails()">remove name  storage</button>
+     <br><br>
+   <button onclick="removeIdDetails()">remove name  storage</button>
+
+
+    <script>
+
+
+        function getDetils(){
+                let username = document.getElementById("name").value
+                let id = document.getElementById("id").value
+
+                localStorage.setItem("name", `${username}` )
+                localStorage.setItem("id", `${id}` )
+
+                
+        }
+
+        function removeDetails(){
+                localStorage.clear()
+                alert("removed")
+        }
+
+        function removeNameDetails(){
+            localStorage.removeItem('name')
+        }
+
+        function removeIdDetails(){
+            localStorage.removeItem('id')
+        }
+    
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="search" placeholder="Type something...">
+
+    <script>
+
+        //“In first debounce(callback, ...) we are just passing the callback, that we can use later. But inside setTimeout,
+        //  we are calling the callback function — means running it that is logSearch(e)
+
+        function debounce(callback, delay) {
+            let timer;
+
+            return function (e) {
+                clearTimeout(timer); // clear previous timeout
+
+                timer = setTimeout(() => {
+                    callback(e); // call the actual function after delay  => logSearch(e)
+                }, delay);
+            };
+        }
+
+        function logSearch(e) {
+            console.log("Searching...", e.target.value );
+        }
+
+        const debouncedSearch = debounce(logSearch, 500);
+
+        document.getElementById("search").addEventListener("input", debouncedSearch)
+
+    </script>
+
+<!-- <script>
+    function sayHello() {
+  console.log("Hello!");
+}
+
+function callAfterDelay(callback) {
+  setTimeout(callback, 2000); // wait 2 seconds then run callback
+}
+
+callAfterDelay(sayHello);
+/// -----------------------------------------------
+function sayHello(name) {
+  console.log("Hello, " + name + "!");
+}
+
+function callNow(callback, value) {
+  callback(value);
+}
+
+callNow(sayHello, "Kushal");
+</script> -->
+
+    <!-- <script>
+        function deboune(func, delay){
+            let timeoutId;
+            return function(...args){
+                clearTimeout(timeoutId)
+                timeoutId = setTimeout( ()=> {
+                    func.apply(this, args)
+                }, delay)
+            }
+        }
+
+        const search = (e) => {
+            console.log("api call for search:" , e.target.value);
+            
+        }
+
+        const debouncedSearch = deboune(search , 500)
+
+        document.getElementById("search").addEventListener("input", debouncedSearch)
+    </script> -->
+</body>
+</html>
+
+
+
